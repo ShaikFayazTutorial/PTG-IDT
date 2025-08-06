@@ -1,0 +1,97 @@
+Below is the india request 
+{
+  "processingOptions": {
+    "responseSummary": "FullDetails",
+    "documentAmountType": "GrossAmount",
+    "chargeResponse": "SeparateAuthority",
+    "chargeIncludedInAmounts": false
+  },
+  "hostSystem": "00DWE0000062UBR",
+  "hostRequestLogId": "00DWE0000062UBR",
+  "externalCompanyId": "1005297381-0fwWE0000000H7QYAU",
+  "documents": [
+    {
+      "uniqueDocumentNumber": "1005297381-0fwWE0000000H7QYAU&#124;KSIPL-0000000000004&#124;S&#124;2025",
+      "registrations": [
+        {
+          "type": "BuyerRole",
+          "registrationNumber": []
+        },
+        {
+          "type": "SellerRole",
+          "registrationNumber": [
+            "29AABCJ9086F101"
+          ]
+        }
+      ],
+      "orderDate": "7/17/2025",
+      "lines": [
+        {
+          "quantities": [
+            {
+              "uom": "each",
+              "amount": 10
+            }
+          ],
+          "productCode": "S-ONP-RFT-ABDS",
+          "partNumber": "S-ONP-RFT-ABDS",
+          "lineNumber": "1",
+          "description": "ABDS Site License",
+          "amount": 40756.73,
+          "addresses": [
+            {
+              "type": "buyerPrimary",
+              "region": "MH",
+              "postcode": "400056",
+              "geocode": "",
+              "country": "IN",
+              "city": "Mumbai"
+            },
+            {
+              "type": "sellerPrimary",
+              "region": "KA",
+              "postcode": "560048",
+              "geocode": "",
+              "country": "IN",
+              "city": "Bengaluru"
+            },
+            {
+              "type": "shipFrom",
+              "region": "KA",
+              "postcode": "560048",
+              "geocode": "",
+              "country": "IN",
+              "city": "Bengaluru"
+            },
+            {
+              "type": "shipTo",
+              "region": "MH",
+              "postcode": "400056",
+              "geocode": "",
+              "country": "IN",
+              "city": "Mumbai"
+            },
+            {
+              "type": "supply",
+              "region": "MH",
+              "postcode": "400056",
+              "geocode": "",
+              "country": "IN",
+              "city": "Mumbai"
+            }
+          ]
+        }
+      ],
+      "isCredit": false,
+      "invoiceNumber": "KSIPL-0000000000004",
+      "documentType": "Invoice",
+      "documentNumber": "3ttWE0000001bdRYAQ",
+      "documentDate": "2025-07-17",
+      "customerNumber": "ACC-000000493",
+      "customerName": "Deloitte India Test Account",
+      "currencyCode": "INR",
+      "addresses": []
+    }
+  ],
+  "companyRole": "S"
+}
